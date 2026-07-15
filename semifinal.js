@@ -1,0 +1,1 @@
+const semi=["argentina","france","croatia","moroco"]
